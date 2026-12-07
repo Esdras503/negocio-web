@@ -1,6 +1,7 @@
 import SiteHeader from '../components/home/SiteHeader';
 import HomeHero from '../components/home/HomeHero';
 import DemoShowcase from '../components/home/DemoShowcase';
+import SoftwareShowcase from '../components/home/SoftwareShowcase';
 import PricingSection from '../components/home/PricingSection';
 import ProcessSection from '../components/home/ProcessSection';
 import ValueSection from '../components/home/ValueSection';
@@ -26,6 +27,7 @@ export default function Home() {
       <main id="contenido">
         <HomeHero />
         <DemoShowcase />
+        <SoftwareShowcase />
         <PricingSection />
         <ProcessSection />
         <ValueSection />
